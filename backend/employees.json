@@ -1,0 +1,31 @@
+[
+  {
+    "id": "EMP001",
+    "name": "Charan Mandakuriti",
+    "email": "charanmandakuriti@gmail.com",
+    "department": "engineering"
+  },
+  {
+    "id": "EMP002",
+    "name": "Harshavardhan Vandranki",
+    "email": "harshavardhan.vandranki@gmail.com",
+    "department": "engineering"
+  },
+  {
+    "id": "EMP003",
+    "name": "Satya Mahesh Kolli",
+    "email": "satyamahesh.kolli03@gmail.com",
+    "department": "camera"
+  },
+  {
+    "id": "EMP004",
+    "name": "Alex Doe",
+    "email": "alex.doe@example.com",
+    "department": "design"
+  },
+  {
+    "id": "EMP005",
+    "name": "Jane Smith",
+    "email": "jane.smith@example.com"
+  }
+]
