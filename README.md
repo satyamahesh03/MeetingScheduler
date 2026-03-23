@@ -18,9 +18,22 @@ This project demonstrates a fully autonomous AI agent capable of task decomposit
    npm install
    ```
 
-2. **Set up Environment Variables:**
-   - Copy `.env.example` to `.env` in the root or `backend` folder.
-   - Paste your API keys into the `.env`.
+2. **Set up Local Configuration:**
+   Since sensitive files are excluded from GitHub, you must create them manually in the `backend/` directory:
+
+   **A. Create `backend/.env`:**
+   ```env
+   GROQ_API_KEY=your_groq_key_here
+   GOOGLE_GEMINI_API_KEY=your_gemini_key_here
+   PORT=8000
+   ```
+
+   **B. Set up Google Calendar API (`backend/credentials.json`):**
+   1. Go to the [Google Cloud Console](https://console.cloud.google.com/).
+   2. Enable the **Google Calendar API**.
+   3. Create **OAuth 2.0 Credentials** (Desktop app).
+   4. Download the JSON file and rename it to `credentials.json`.
+   5. Place it directly inside the `backend/` folder.
 
 3. **Run the Application:**
 
@@ -29,6 +42,7 @@ This project demonstrates a fully autonomous AI agent capable of task decomposit
    cd backend
    npm start
    ```
+   *(On first run, the terminal will provide a URL to authorize your Google account. Follow the prompt to generate `token.json`.)*
 
    **Start the frontend (Vite React app):**
    ```bash
